@@ -1,6 +1,6 @@
 dist/
 node_modules/
-.vscode/
 *.log
 .DS_Store
 *.zip
+config.bat
